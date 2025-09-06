@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>exercise-2</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <div>
+      <!-- grid-1 -->
+      <div
+        class="grid grid items-center justify-center span-2 rounded-lg bg-blue-600 text-white m-4 p-4"
+      >
+        <h2 class="font-bold text-lg">featured-contant</h2>
+        <p class="font-grey-900 text-sm items-center justify-center">
+          these spans across all colums
+        </p>
+      </div>
+      <!-- 2nd one -->
+      <div
+        class="grid grid-cols-3 items-center gap-6 m-2 justify-center  p-4 rounded-lg text-white"
+      >
+        <!-- right-side (takes 2 cols) -->
+        <div class=" bg-green-600 col-span-2">
+          <h2 class="font-bold text-lg">Right Section</h2>
+          <p class="text-gray-200 text-sm">Takes 2 columns</p>
+        </div>
+
+        <!-- left-side (takes 1 col) -->
+        <div class=" bg-green-600 col-span-1">
+          <h2 class="font-bold text-lg">Left Side</h2>
+          <p class="text-gray-200 text-sm">Takes 1 column</p>
+        </div>
+      </div>
+      <!-- coulum-3 -->
+       <div class="grid grid-cols-3 items-center ">
+        <!-- grid-1 -->
+         <div class="bg-purple-600 text-white rounded-lg p-2 m-2">
+             <h2 class="font-bold text-lg">column-1</h2>
+             <p class="text-gray-200 text-sm">equal width</p>
+         </div>
+         <!-- coulm-2 -->
+         <div class="bg-purple-600 text-white rounded-lg p-2 m-2">
+             <h2 class="font-bold text-lg">column-2</h2>
+             <p class="text-gray-200 text-sm">equal width</p>
+         </div>
+         <!-- coulm-3 -->
+         <div class="bg-purple-600 text-white rounded-lg p-2 m-2">
+             <h2 class="font-bold text-lg">column-3</h2>
+             <p class="text-gray-200 text-sm">equal width</p>
+         </div>
+
+       </div>
+
+
+
+    </div>
+  </body>
+</html>
